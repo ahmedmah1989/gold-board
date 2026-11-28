@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T19:10:31.470741+00:00",
+  "generatedAt": "2026-11-28T19:15:31.316929+00:00",
   "sources": {
     "isagha": {
       "sourceTime": "2026-11-28T19:15:30+02:00",
@@ -14,8 +14,8 @@
         "buy": 5755.0
       },
       "status": "available",
-      "requestedAt": "2026-11-28T19:10:28.476435+00:00",
-      "fetchedAt": "2026-11-28T19:10:28.643823+00:00",
+      "requestedAt": "2026-11-28T19:15:27.443536+00:00",
+      "fetchedAt": "2026-11-28T19:15:27.942724+00:00",
       "url": "https://market.isagha.com/prices"
     },
     "isagha_silver": {
@@ -52,8 +52,8 @@
         "buy": 43.62
       },
       "status": "available",
-      "requestedAt": "2026-11-28T19:10:28.477036+00:00",
-      "fetchedAt": "2026-11-28T19:10:28.759686+00:00",
+      "requestedAt": "2026-11-28T19:15:27.444299+00:00",
+      "fetchedAt": "2026-11-28T19:15:28.045423+00:00",
       "url": "https://market.isagha.com/prices/silver"
     },
     "misr": {
@@ -64,26 +64,26 @@
       "sourceTimeKind": "bank_page_quote_update",
       "timezoneAssumption": "Africa/Cairo; page time has no explicit UTC offset",
       "status": "available",
-      "requestedAt": "2026-11-28T19:10:28.477538+00:00",
-      "fetchedAt": "2026-11-28T19:10:29.994354+00:00",
+      "requestedAt": "2026-11-28T19:15:27.444891+00:00",
+      "fetchedAt": "2026-11-28T19:15:29.676961+00:00",
       "url": "https://www.banquemisr.com/CAPITAL-MARKETS/Exchange-Rates-and-Currencies"
     },
     "gold": {
       "sell": 3650.0,
-      "sourceTime": "2026-11-28T19:10:26+00:00",
+      "sourceTime": "2026-11-28T19:15:26+00:00",
       "name": "gold-api.com",
       "sourceTimeKind": "provider_upstream_fetch",
       "quoteType": "spot_reference",
       "currency": "USD",
       "unit": "troy_ounce",
       "status": "available",
-      "requestedAt": "2026-11-28T19:10:28.477944+00:00",
-      "fetchedAt": "2026-11-28T19:10:28.790029+00:00",
+      "requestedAt": "2026-11-28T19:15:27.445713+00:00",
+      "fetchedAt": "2026-11-28T19:15:27.539472+00:00",
       "url": "https://api.gold-api.com/price/XAU"
     },
     "nbe": {
       "url": "https://www.nbe.com.eg/NBE/E/#/EN/ExchangeRates",
-      "fetchedAt": "2026-11-28T19:10:29.994761+00:00",
+      "fetchedAt": "2026-11-28T19:15:29.677494+00:00",
       "quoteType": "bank_quote",
       "status": "unavailable",
       "errorCode": "unrecognized",
@@ -91,7 +91,7 @@
     },
     "cbe": {
       "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates",
-      "fetchedAt": "2026-11-28T19:10:29.994971+00:00",
+      "fetchedAt": "2026-11-28T19:15:29.677788+00:00",
       "quoteType": "average_market_reference",
       "buy": 54.7695,
       "sell": 54.8695,
@@ -108,7 +108,7 @@
       "sourceTimeKind": "provider_reported_update_not_independently_verified",
       "documentation": "https://goldtimo.com/eg/en/docs",
       "status": "available",
-      "checkedAt": "2026-11-28T19:10:31.920236+00:00",
+      "checkedAt": "2026-11-28T19:15:32.055170+00:00",
       "karats": {
         "24": {
           "symbol": "XAU",
@@ -119,7 +119,7 @@
           "gram": 6616,
           "gramBuy": 6629,
           "gramSell": 6603,
-          "updatedAt": "2026-11-28T21:10:31+02:00",
+          "updatedAt": "2026-11-28T21:15:31+02:00",
           "status": "available"
         },
         "22": {
@@ -131,7 +131,7 @@
           "gram": 6064,
           "gramBuy": 6076,
           "gramSell": 6052,
-          "updatedAt": "2026-11-28T21:10:31+02:00",
+          "updatedAt": "2026-11-28T21:15:31+02:00",
           "status": "available"
         },
         "21": {
@@ -143,7 +143,7 @@
           "gram": 5789,
           "gramBuy": 5801,
           "gramSell": 5777,
-          "updatedAt": "2026-11-28T21:10:31+02:00",
+          "updatedAt": "2026-11-28T21:15:31+02:00",
           "status": "available"
         },
         "18": {
@@ -155,7 +155,7 @@
           "gram": 4962,
           "gramBuy": 4972,
           "gramSell": 4952,
-          "updatedAt": "2026-11-28T21:10:31+02:00",
+          "updatedAt": "2026-11-28T21:15:31+02:00",
           "status": "available"
         }
       }
