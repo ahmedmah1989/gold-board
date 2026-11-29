@@ -64,6 +64,7 @@ jobs:
         run: python collect.py
       - run: python local_history.py
       - run: python store_offers.py
+      - run: python local_backup.py
       - run: python collection_health.py
       - run: python audit_checks.py
       - run: node audit_snapshot.test.js
