@@ -1,6 +1,7 @@
 """Conditional market alerts. Credentials stay in environment; no configuration is public."""
 import hashlib, json, math, os, urllib.request
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent
@@ -67,6 +68,20 @@ def evaluate(state,current,local):
             state['localPeaks']={k:max(v,local['local'+k]) for k,v in peaks.items()}
     return why,created
 
+DIVERGE=1.5  # percent; iSagha vs Dahab Zaman 21k gram sell
+
+def divergence(snapshot,state,now=None):
+    """One alert per Cairo day when the two local sell prices disagree by DIVERGE percent or more."""
+    now=now or datetime.now(timezone.utc)
+    try:
+        d=snapshot.get('crosschecks',{}).get('dahabzaman',{});pct=d.get('vsIsagha21Pct')
+        if d.get('status')!='available' or type(pct) not in (int,float) or not math.isfinite(pct) or abs(pct)<DIVERGE:return None
+        day=now.astimezone(ZoneInfo('Africa/Cairo')).date().isoformat()
+        if state.get('divergence',{}).get('day')==day:return None
+        a=snapshot['sources']['isagha']
+        return {'day':day,'text':f"سعر عيار 21 مختلف بين المصدرين بنسبة {pct:+.2f}%: آي صاغة {a['21']['sell']:,.2f} ج، دهب زمان {d['21']['sell']:,.2f} ج. راجع أنهي مصدر متأخر."}
+    except (KeyError,TypeError,ValueError):return None
+
 def save(value):
     STATE.parent.mkdir(exist_ok=True)
     temp=STATE.with_suffix('.tmp');temp.write_text(json.dumps(value,ensure_ascii=False,indent=2),encoding='utf-8');temp.replace(STATE)
@@ -111,10 +126,11 @@ def main():
     public['enabled']=True
     if state.get('delivery',{}).get('status')=='pending_or_unknown':
         public['status']='delivery_needs_review';state['service']=public;save(state);print('Telegram: prior uncertain delivery requires review.');return
-    current=observation(snapshot);local=local_observation(snapshot)
-    if current is None and local is None:
+    current=observation(snapshot);local=local_observation(snapshot);div=divergence(snapshot,state)
+    if current is None and local is None and div is None:
         public['status']='waiting_for_fresh_synchronized_quotes';state['service']=public;save(state);print('Telegram: no alert; quotes are incomplete or unsynchronized.');return
-    why,created=evaluate(state,current,local)
+    why,created=evaluate(state,current,local) if (current or local) else ([],False)
+    if div:why.append(div['text'])
     if not why:
         public['status']='local_monitoring_gap_waiting' if current is None else 'baseline_created' if created else 'no_material_change';state['service']=public;save(state);print('Telegram: references evaluated; no material-change message.');return
     identity=hashlib.sha256(json.dumps({'baseline':state.get('baseline'),'localBaseline':state.get('localBaseline'),'current':current,'local':local,'reasons':why},sort_keys=True).encode()).hexdigest()[:20]
@@ -129,6 +145,7 @@ def main():
         req=urllib.request.Request('https://api.telegram.org/bot'+token+'/sendMessage',data=payload,headers={'Content-Type':'application/json'},method='POST')
         with urllib.request.urlopen(req,timeout=20) as response:result=json.load(response)
         if result.get('ok') is not True:raise ValueError('Rejected')
+        if div:state['divergence']={'day':div['day'],'sentAt':public['checkedAt']}
         if current:state['baseline']=current
         if local:state['localBaseline']={**local,**{'dd'+k:(v-local['local'+k])/v*100 for k,v in state['localPeaks'].items()}}
         state['delivery']={'id':identity,'status':'sent','sentAt':public['checkedAt']};public['status']='sent';state['service']=public;save(state);print('Telegram: one material-change alert sent.')
