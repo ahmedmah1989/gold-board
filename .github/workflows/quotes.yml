@@ -75,11 +75,18 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python notify_telegram.py
+      - name: Watch published prices and tell the owner when they stop or look wrong
+        # Never blocks saving the collected prices.
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python price_watch.py
       - name: Save latest source observations
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/quotes.json data/alert-state.json data/offers.json data/history.json data/audit.json data/local-history.json data/collection-health.json data/site/*.json
+          git add data/quotes.json data/alert-state.json data/offers.json data/history.json data/audit.json data/local-history.json data/collection-health.json data/watch-state.json data/site/*.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh timestamped public source quotes'
             # Guard: integrate anything pushed during this run. On conflict,
