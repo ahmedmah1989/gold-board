@@ -42,6 +42,31 @@ def source_state(local, now):
         if p['buy'] > p['sell']: return None
     return 'fresh' if age <= 600 else 'quiet'
 
+BACKUP_AGE = 3600  # Same rule as the site (dahabology quote-state.js localQuote): backup shown only when checked within 1 hour.
+
+def backup_state(quotes, now):
+    """'backup' when iSagha is available but older than the 24-hour display rule (a long weekend or
+    holiday hold) and the site would show Dahab Zaman's fresh sell price instead. None otherwise.
+    Mirrors dahabology's localQuote(): fresh within 1 hour, positive 21k and 24k sell, 24k = 21k*24/21 within 0.5%."""
+    local = quotes.get('sources', {}).get('isagha', {})
+    if local.get('status') != 'available': return None
+    try:
+        t = datetime.fromisoformat(local.get('sourceTime').replace('Z', '+00:00'))
+        if t.tzinfo is None or (now - t).total_seconds() <= SOURCE_DISPLAY_LIMIT: return None
+    except (TypeError, ValueError, AttributeError): return None
+    d = quotes.get('crosschecks', {}).get('dahabzaman') or {}
+    if d.get('status') != 'available': return None
+    try:
+        bt = datetime.fromisoformat(d.get('sourceTime').replace('Z', '+00:00'))
+        if bt.tzinfo is None: return None
+        age = (now - bt).total_seconds()
+    except (TypeError, ValueError, AttributeError): return None
+    if not -120 <= age <= BACKUP_AGE: return None
+    s21, s24 = (d.get(k, {}).get('sell') for k in ('21', '24'))
+    if not all(isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v) and v > 0 for v in (s21, s24)): return None
+    if abs(s24/(s21*24/21) - 1) > 0.005: return None
+    return 'backup'
+
 def generated_at_least(published, expected):
     """True when the published generation time is the expected run's own or a later one.
     A newer published generation means a subsequent run superseded this one's commit
@@ -62,7 +87,7 @@ def validate(quotes, offers, now, expected=None):
     if expected and not generated_at_least(quotes.get('generatedAt'), expected): return False
     if not recent(offers.get('checkedAt'), now): return False
     local = quotes.get('sources', {}).get('isagha', {})
-    if source_state(local, now) is None: return False
+    if source_state(local, now) is None and backup_state(quotes, now) is None: return False
     if not recent(local.get('fetchedAt'), now): return False
     return isinstance(offers.get('offers'), list) and bool(offers['offers'])
 
@@ -107,6 +132,10 @@ def main():
     def check(quotes, offers, at, exp):
         if not validate(quotes, offers, at, exp): return False
         local = quotes.get('sources', {}).get('isagha', {})
+        if source_state(local, at) is None and not quiet_reported:
+            quiet_reported.append(True)
+            print('::warning::iSagha price is older than 24 hours (last ' + str(local.get('sourceTime'))
+                  + '). The site shows the fresh Dahab Zaman backup sell price, so the pipeline is accepted.')
         if source_state(local, at) == 'quiet' and not quiet_reported:
             quiet_reported.append(True)
             print('::warning::Local source is quiet: last published price time '

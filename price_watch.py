@@ -105,7 +105,7 @@ def checks(quotes, offers, state, now):
             now_problems['isagha_time'] = 'وقت تحديث آي صاغة في المستقبل (' + st.astimezone(CAIRO).strftime('%d/%m %H:%M') + '). غالبًا غلط في المصدر.'
         elif (now-st).total_seconds() > limit*3600:
             hours = (now-st).total_seconds()/3600
-            now_problems['isagha_stale'] = f'سعر آي صاغة واقف بقاله {hours:.0f} ساعة (آخر تحديث ' + st.astimezone(CAIRO).strftime('%d/%m %H:%M') + f' بتوقيت مصر). المسموح في الوقت ده {limit} ساعات.'
+            now_problems['isagha_stale'] = f'سعر آي صاغة واقف بقاله {hours:.0f} ساعة (آخر تحديث ' + st.astimezone(CAIRO).strftime('%d/%m %H:%M') + f' بتوقيت مصر). المسموح في الوقت ده {limit} ساعات.' + (' الموقع بيعرض سعر بيع دهب زمان مكانه.' if ((quotes.get('crosschecks') or {}).get('dahabzaman') or {}).get('status') == 'available' and hours > 24 else '')
         prices = {k: a.get(k) or {} for k in ('24', '21')}
         bad = [k for k, p in prices.items() if not (good(p.get('sell')) and good(p.get('buy')))]
         if bad:
