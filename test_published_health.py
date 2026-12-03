@@ -1,6 +1,6 @@
 import copy, unittest
 from datetime import datetime, timezone, timedelta
-from published_health import validate, recent, wait_for_publication, source_state, generated_at_least
+from published_health import validate, recent, wait_for_publication, source_state, generated_at_least, backup_state
 
 class PublishedHealthTests(unittest.TestCase):
     def setUp(self):
@@ -36,6 +36,22 @@ class PublishedHealthTests(unittest.TestCase):
         for value in [None,'bad','2026-11-20T14:00:00',(self.now+timedelta(minutes=3)).isoformat(),(self.now-timedelta(minutes=11)).isoformat()]:
             self.assertFalse(recent(value,self.now))
         for bad in [{},{'checkedAt':self.t,'offers':[]}]: self.assertFalse(validate(self.q,bad,self.now))
+    def test_long_holiday_hold_accepted_when_site_shows_fresh_backup(self):
+        self.q['sources']['isagha']['sourceTime']=(self.now-timedelta(hours=30)).isoformat()
+        self.assertFalse(validate(self.q,self.o,self.now))
+        self.q['crosschecks']={'dahabzaman':{'status':'available','sourceTime':(self.now-timedelta(minutes=4)).isoformat(),'21':{'sell':5550.0},'24':{'sell':6342.86}}}
+        self.assertTrue(validate(self.q,self.o,self.now))
+        self.assertEqual(backup_state(self.q,self.now),'backup')
+    def test_backup_never_hides_a_real_problem(self):
+        self.q['sources']['isagha']['sourceTime']=(self.now-timedelta(hours=30)).isoformat()
+        good={'status':'available','sourceTime':(self.now-timedelta(minutes=4)).isoformat(),'21':{'sell':5550.0},'24':{'sell':6342.86}}
+        for change in [{'status':'unavailable'},{'sourceTime':(self.now-timedelta(hours=2)).isoformat()},{'21':{'sell':0}},{'24':{'sell':7000.0}},{'sourceTime':'bad'}]:
+            self.q['crosschecks']={'dahabzaman':{**good,**change}}
+            self.assertFalse(validate(self.q,self.o,self.now),change)
+        # Backup is only for an old iSagha price, not a broken iSagha.
+        self.q['crosschecks']={'dahabzaman':good}
+        self.q['sources']['isagha']['status']='unavailable'
+        self.assertIsNone(backup_state(self.q,self.now))
     def test_bad_prices_fail_closed(self):
         for v in [0,-1,float('nan'),float('inf'),True,'5550']:
             q=copy.deepcopy(self.q);q['sources']['isagha']['21']['sell']=v
