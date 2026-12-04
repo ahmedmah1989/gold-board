@@ -1,27 +1,28 @@
 {
   "schemaVersion": 1,
-  "automatedCheckedAt": "2026-12-04T00:01:07.973287+00:00",
-  "quoteSnapshotTime": "2026-12-04T00:00:45.377328+00:00",
+  "automatedCheckedAt": "2026-12-04T00:03:06.769448+00:00",
+  "quoteSnapshotTime": "2026-12-04T00:02:34.123910+00:00",
   "arithmetic": {
     "method": "Python Decimal with original input prices; frontend independently checked in Node tests",
     "values": {
-      "gramUSD": 119.90588749872491,
-      "globalEGP": 6471.320748306183,
-      "gapEGP": 197.17925169381706,
-      "gapUSD": 3.6534973447066346,
-      "gapPercent": 3.046970770926896,
-      "implied": 55.61445012506925,
-      "fxGap": 1.6444501250692458,
-      "fxPercent": 3.046970770926896
+      "gramUSD": 119.9209974172405,
+      "globalEGP": 6472.13623060847,
+      "gapEGP": 196.3637693915299,
+      "gapUSD": 3.63838742619103,
+      "gapPercent": 3.033986961876249,
+      "implied": 55.60744276332461,
+      "fxGap": 1.6374427633246114,
+      "fxPercent": 3.033986961876249
     },
     "note": "Arithmetic only; snapshot timestamps must be assessed separately. Values are retained at quoteSnapshotTime, not live prices."
   },
   "historyProfile": {
     "expectedWeekdays": 267,
-    "availableWeekdays": 265,
+    "availableWeekdays": 264,
     "missingWeekdays": [
       "2025-12-10",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "lastReferenceDate": "2026-12-02",
     "maxCalendarGap": 3,
