@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T19:15:28.672953+00:00",
+  "generatedAt": "2026-12-06T19:20:55.068896+00:00",
   "sources": {
     "isagha": {
       "sourceTime": "2026-12-06T14:32:55+02:00",
@@ -14,8 +14,8 @@
         "buy": 5870.0
       },
       "status": "available",
-      "requestedAt": "2026-12-06T19:15:25.866955+00:00",
-      "fetchedAt": "2026-12-06T19:15:26.034834+00:00",
+      "requestedAt": "2026-12-06T19:20:27.061497+00:00",
+      "fetchedAt": "2026-12-06T19:20:27.624078+00:00",
       "url": "https://market.isagha.com/prices"
     },
     "isagha_silver": {
@@ -52,38 +52,32 @@
         "buy": 46.37
       },
       "status": "available",
-      "requestedAt": "2026-12-06T19:15:25.867568+00:00",
-      "fetchedAt": "2026-12-06T19:15:26.185111+00:00",
+      "requestedAt": "2026-12-06T19:20:27.062424+00:00",
+      "fetchedAt": "2026-12-06T19:20:27.714875+00:00",
       "url": "https://market.isagha.com/prices/silver"
     },
     "misr": {
-      "sourceTime": "2026-12-06T14:12:43+02:00",
-      "buy": 53.87,
-      "sell": 53.97,
-      "quoteType": "notes",
-      "sourceTimeKind": "bank_page_quote_update",
-      "timezoneAssumption": "Africa/Cairo; page time has no explicit UTC offset",
-      "status": "available",
-      "requestedAt": "2026-12-06T19:15:25.868052+00:00",
-      "fetchedAt": "2026-12-06T19:15:27.583365+00:00",
-      "url": "https://www.banquemisr.com/CAPITAL-MARKETS/Exchange-Rates-and-Currencies"
+      "status": "unavailable",
+      "fetchedAt": "2026-12-06T19:20:27.062996+00:00",
+      "url": "https://www.banquemisr.com/CAPITAL-MARKETS/Exchange-Rates-and-Currencies",
+      "reason": "تعذر توثيق السعر ووقت المصدر؛ لم يُستخدم سعر بديل"
     },
     "gold": {
       "sell": 3795.149902,
-      "sourceTime": "2026-12-06T19:15:19+00:00",
+      "sourceTime": "2026-12-06T19:20:19+00:00",
       "name": "gold-api.com",
       "sourceTimeKind": "provider_upstream_fetch",
       "quoteType": "spot_reference",
       "currency": "USD",
       "unit": "troy_ounce",
       "status": "available",
-      "requestedAt": "2026-12-06T19:15:25.868463+00:00",
-      "fetchedAt": "2026-12-06T19:15:26.232009+00:00",
+      "requestedAt": "2026-12-06T19:20:27.063585+00:00",
+      "fetchedAt": "2026-12-06T19:20:27.820398+00:00",
       "url": "https://api.gold-api.com/price/XAU"
     },
     "nbe": {
       "url": "https://www.nbe.com.eg/NBE/E/#/EN/ExchangeRates",
-      "fetchedAt": "2026-12-06T19:15:27.583841+00:00",
+      "fetchedAt": "2026-12-06T19:20:53.522819+00:00",
       "quoteType": "bank_quote",
       "status": "unavailable",
       "errorCode": "unrecognized",
@@ -91,7 +85,7 @@
     },
     "cbe": {
       "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates",
-      "fetchedAt": "2026-12-06T19:15:27.584084+00:00",
+      "fetchedAt": "2026-12-06T19:20:53.523135+00:00",
       "quoteType": "average_market_reference",
       "buy": 53.8671,
       "sell": 53.9671,
@@ -108,7 +102,7 @@
       "sourceTimeKind": "provider_reported_update_not_independently_verified",
       "documentation": "https://goldtimo.com/eg/en/docs",
       "status": "available",
-      "checkedAt": "2026-12-06T19:15:29.117489+00:00",
+      "checkedAt": "2026-12-06T19:20:55.769388+00:00",
       "karats": {
         "24": {
           "symbol": "XAU",
@@ -119,7 +113,7 @@
           "gram": 6755,
           "gramBuy": 6769,
           "gramSell": 6742,
-          "updatedAt": "2026-12-06T21:15:29+02:00",
+          "updatedAt": "2026-12-06T21:20:55+02:00",
           "status": "available"
         },
         "22": {
@@ -131,7 +125,7 @@
           "gram": 6192,
           "gramBuy": 6204,
           "gramSell": 6179,
-          "updatedAt": "2026-12-06T21:15:29+02:00",
+          "updatedAt": "2026-12-06T21:20:55+02:00",
           "status": "available"
         },
         "21": {
@@ -143,7 +137,7 @@
           "gram": 5911,
           "gramBuy": 5922,
           "gramSell": 5899,
-          "updatedAt": "2026-12-06T21:15:29+02:00",
+          "updatedAt": "2026-12-06T21:20:55+02:00",
           "status": "available"
         },
         "18": {
@@ -155,7 +149,7 @@
           "gram": 5066,
           "gramBuy": 5076,
           "gramSell": 5056,
-          "updatedAt": "2026-12-06T21:15:29+02:00",
+          "updatedAt": "2026-12-06T21:20:55+02:00",
           "status": "available"
         }
       }
@@ -165,9 +159,9 @@
       "store": "دهب زمان",
       "side": "sell_only",
       "note": "Listed price of plain BTC pounds and 1 g bar divided by weight; making charge is declared separately.",
-      "checkedAt": "2026-12-06T19:15:51.043060+00:00",
+      "checkedAt": "2026-12-06T19:21:21.408061+00:00",
       "status": "available",
-      "sourceTime": "2026-12-06T19:15:39.843124+00:00",
+      "sourceTime": "2026-12-06T19:21:07.870937+00:00",
       "sourceTimeKind": "store_page_check_time_not_publication_time",
       "21": {
         "sell": 5930.0
