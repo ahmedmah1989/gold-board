@@ -4,9 +4,9 @@
     "confirmedAt": "2026-11-11T12:38:49.949852+00:00"
   },
   "service": {
-    "checkedAt": "2026-12-06T02:35:52.650205+00:00",
+    "checkedAt": "2026-12-06T02:40:51.904582+00:00",
     "enabled": true,
-    "status": "waiting_for_fresh_synchronized_quotes"
+    "status": "sent"
   },
   "localBaseline": {
     "local24": 6228.5,
@@ -20,9 +20,9 @@
     "21": 6155.0
   },
   "delivery": {
-    "id": "35ba8f2bbca16067b996",
+    "id": "a892de9c1f0e742dae66",
     "status": "sent",
-    "sentAt": "2026-11-21T09:35:55.453538+00:00"
+    "sentAt": "2026-12-06T02:40:51.904582+00:00"
   },
   "baseline": {
     "local24": 6491.5,
@@ -35,5 +35,9 @@
     "bank": 54.27,
     "ounce": 3621.899902,
     "time": 1795514443.0
+  },
+  "divergence": {
+    "day": "2026-12-06",
+    "sentAt": "2026-12-06T02:40:51.904582+00:00"
   }
 }
