@@ -1,30 +1,25 @@
 {
   "schemaVersion": 1,
   "collectorVersion": 2,
-  "checkedDate": "2026-12-06",
-  "checkedAt": "2026-12-06T00:01:12.161470+00:00",
+  "checkedDate": "2026-12-07",
+  "checkedAt": "2026-12-07T00:01:08.146715+00:00",
   "source": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{date}/v1/currencies/xau.json",
   "fallbackSource": "https://{date}.currency-api.pages.dev/v1/currencies/xau.json",
   "kind": "daily_reference_not_exchange_close",
   "independentVerification": "partial_manual_sample_only",
   "profile": {
-    "expectedWeekdays": 265,
+    "expectedWeekdays": 266,
     "availableWeekdays": 263,
     "missingWeekdays": [
       "2025-12-10",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-07"
     ],
     "lastReferenceDate": "2026-12-04",
     "maxCalendarGap": 3,
     "calendar": "Weekdays only; exchange holidays not independently reconciled"
   },
   "points": [
-    {
-      "d": "2024-12-03",
-      "usd": 2635.19262863,
-      "egp": 131043.4769638,
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-03/v1/currencies/xau.json"
-    },
     {
       "d": "2024-12-04",
       "usd": 2640.25287286,
@@ -44,9 +39,10 @@
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-06/v1/currencies/xau.json"
     },
     {
-      "d": "2025-11-29",
-      "usd": 4216.34576059,
-      "egp": 200050.26287482
+      "d": "2024-12-07",
+      "usd": 2633.04028473,
+      "egp": 131508.5652129,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-07/v1/currencies/xau.json"
     },
     {
       "d": "2025-11-30",
@@ -1920,6 +1916,12 @@
       "usd": 3790.4473903,
       "egp": 204287.38943398,
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-05/v1/currencies/xau.json"
+    },
+    {
+      "d": "2026-12-06",
+      "usd": 3790.4473903,
+      "egp": 204390.16013427,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-06/v1/currencies/xau.json"
     }
   ]
 }
