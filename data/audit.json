@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "automatedCheckedAt": "2026-12-08T17:01:06.917255+00:00",
-  "quoteSnapshotTime": "2026-12-08T17:00:43.846784+00:00",
+  "automatedCheckedAt": "2026-12-08T17:05:55.846642+00:00",
+  "quoteSnapshotTime": "2026-12-08T17:05:30.077284+00:00",
   "arithmetic": {
     "method": "Python Decimal with original input prices; frontend independently checked in Node tests",
     "values": {
-      "gramUSD": 121.24914665488457,
-      "globalEGP": 6553.5163766965115,
-      "gapEGP": 240.73362330348868,
-      "gapUSD": 4.453906074070096,
-      "gapPercent": 3.67335044983648,
-      "implied": 56.03544591813662,
-      "fxGap": 1.9854459181366175,
-      "fxPercent": 3.67335044983648
+      "gramUSD": 121.18355784585471,
+      "globalEGP": 6549.971301568447,
+      "gapEGP": 244.27869843155284,
+      "gapUSD": 4.51949488309996,
+      "gapPercent": 3.7294621179952068,
+      "implied": 56.06577427477641,
+      "fxGap": 2.0157742747764096,
+      "fxPercent": 3.7294621179952068
     },
     "note": "Arithmetic only; snapshot timestamps must be assessed separately. Values are retained at quoteSnapshotTime, not live prices."
   },
