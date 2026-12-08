@@ -1,31 +1,25 @@
 {
   "schemaVersion": 1,
   "collectorVersion": 2,
-  "checkedDate": "2026-12-07",
-  "checkedAt": "2026-12-07T00:01:08.146715+00:00",
+  "checkedDate": "2026-12-08",
+  "checkedAt": "2026-12-08T00:01:10.040818+00:00",
   "source": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{date}/v1/currencies/xau.json",
   "fallbackSource": "https://{date}.currency-api.pages.dev/v1/currencies/xau.json",
   "kind": "daily_reference_not_exchange_close",
   "independentVerification": "partial_manual_sample_only",
   "profile": {
-    "expectedWeekdays": 266,
-    "availableWeekdays": 263,
+    "expectedWeekdays": 267,
+    "availableWeekdays": 264,
     "missingWeekdays": [
       "2025-12-10",
       "2026-12-03",
-      "2026-12-07"
+      "2026-12-08"
     ],
-    "lastReferenceDate": "2026-12-04",
+    "lastReferenceDate": "2026-12-07",
     "maxCalendarGap": 3,
     "calendar": "Weekdays only; exchange holidays not independently reconciled"
   },
   "points": [
-    {
-      "d": "2024-12-04",
-      "usd": 2640.25287286,
-      "egp": 131345.8946254,
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-04/v1/currencies/xau.json"
-    },
     {
       "d": "2024-12-05",
       "usd": 2647.32565838,
@@ -45,9 +39,10 @@
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-07/v1/currencies/xau.json"
     },
     {
-      "d": "2025-11-30",
-      "usd": 4216.34576059,
-      "egp": 200888.74770568
+      "d": "2024-12-08",
+      "usd": 2633.04652435,
+      "egp": 131590.86945461,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-08/v1/currencies/xau.json"
     },
     {
       "d": "2025-12-01",
@@ -1922,6 +1917,12 @@
       "usd": 3790.4473903,
       "egp": 204390.16013427,
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-06/v1/currencies/xau.json"
+    },
+    {
+      "d": "2026-12-07",
+      "usd": 3766.12371716,
+      "egp": 203064.22836983,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-07/v1/currencies/xau.json"
     }
   ]
 }
