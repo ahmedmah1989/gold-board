@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "automatedCheckedAt": "2026-12-08T00:01:05.351036+00:00",
-  "quoteSnapshotTime": "2026-12-08T00:00:44.611084+00:00",
+  "automatedCheckedAt": "2026-12-08T00:05:52.451503+00:00",
+  "quoteSnapshotTime": "2026-12-08T00:05:29.049064+00:00",
   "arithmetic": {
     "method": "Python Decimal with original input prices; frontend independently checked in Node tests",
     "values": {
-      "gramUSD": 121.5208188880029,
-      "globalEGP": 6570.630677274316,
-      "gapEGP": 200.8693227256832,
-      "gapUSD": 3.714986549393068,
-      "gapPercent": 3.0570782713511067,
-      "implied": 55.72296222131954,
-      "fxGap": 1.6529622213195434,
-      "fxPercent": 3.0570782713511067
+      "gramUSD": 121.60087392545132,
+      "globalEGP": 6574.959253149153,
+      "gapEGP": 196.54074685084723,
+      "gapUSD": 3.63493151194465,
+      "gapPercent": 2.989231404844247,
+      "implied": 55.68627742059928,
+      "fxGap": 1.6162774205992845,
+      "fxPercent": 2.989231404844247
     },
     "note": "Arithmetic only; snapshot timestamps must be assessed separately. Values are retained at quoteSnapshotTime, not live prices."
   },
   "historyProfile": {
-    "expectedWeekdays": 266,
-    "availableWeekdays": 263,
+    "expectedWeekdays": 267,
+    "availableWeekdays": 264,
     "missingWeekdays": [
       "2025-12-10",
       "2026-12-03",
-      "2026-12-07"
+      "2026-12-08"
     ],
-    "lastReferenceDate": "2026-12-04",
+    "lastReferenceDate": "2026-12-07",
     "maxCalendarGap": 3,
     "calendar": "Weekdays only; exchange holidays not independently reconciled"
   },
