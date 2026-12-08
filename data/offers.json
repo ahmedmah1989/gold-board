@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "catalogVersion": 4,
-  "checkedAt": "2026-12-08T22:01:47.957504+00:00",
+  "checkedAt": "2026-12-08T22:05:57.923253+00:00",
   "catalog": [
     {
       "id": "quarter",
@@ -84,6 +84,33 @@
   ],
   "offers": [
     {
+      "name": "ربع جنيه ذهب",
+      "kind": "quarter",
+      "weight": 2,
+      "karat": 21,
+      "productId": "quarter",
+      "store": "الجلا جولد",
+      "brand": "El Galla",
+      "url": "https://www.elgallagold.com/shop/Gold-Coins/Quarter-Gold-Coin/",
+      "requestedAt": "2026-12-08T22:05:32.036612+00:00",
+      "eligible": false,
+      "listedPrice": 12065.0,
+      "goldAmount": 11901.0,
+      "makingAndVAT": 164.0,
+      "taxIncluded": true,
+      "manufacturingIncluded": true,
+      "stampIncluded": null,
+      "shippingIncluded": null,
+      "sourceTime": null,
+      "inStock": null,
+      "identityVerified": true,
+      "reason": "المصنعية والضريبة ضمن الإجمالي المعلن؛ شمول الدمغة والتوافر ووقت تسعير المنتج غير مؤكدة.",
+      "buybackPrice": 11870.0,
+      "cashback": 50.0,
+      "status": "observed",
+      "checkedAt": "2026-12-08T22:05:33.368467+00:00"
+    },
+    {
       "name": "نصف جنيه ذهب",
       "kind": "half",
       "weight": 4,
@@ -92,7 +119,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Coins/Half-Gold-Coin/",
-      "requestedAt": "2026-12-08T22:01:08.274527+00:00",
+      "requestedAt": "2026-12-08T22:05:32.037368+00:00",
       "eligible": false,
       "listedPrice": 24110.0,
       "goldAmount": 23802.0,
@@ -108,9 +135,9 @@
       "buybackPrice": 23740.0,
       "cashback": 100.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:09.821243+00:00",
+      "checkedAt": "2026-12-08T22:05:33.345370+00:00",
       "previousPrice": 24110.0,
-      "previousCheckedAt": "2026-12-08T21:55:32.454634+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:09.821243+00:00"
     },
     {
       "name": "نصف جنيه ذهب",
@@ -121,7 +148,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/coins/btc-half-gold-pound-4-grams",
-      "requestedAt": "2026-12-08T22:01:09.821332+00:00",
+      "requestedAt": "2026-12-08T22:05:33.345438+00:00",
       "eligible": false,
       "listedPrice": 23840.0,
       "sourceTime": null,
@@ -135,9 +162,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 328.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:11.652654+00:00",
+      "checkedAt": "2026-12-08T22:05:35.096949+00:00",
       "previousPrice": 23840.0,
-      "previousCheckedAt": "2026-12-08T21:55:34.456909+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:11.652654+00:00"
     },
     {
       "name": "جنيه ذهب",
@@ -148,7 +175,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Coins/One-Gold-Coin/",
-      "requestedAt": "2026-12-08T22:01:10.070846+00:00",
+      "requestedAt": "2026-12-08T22:05:33.368512+00:00",
       "eligible": false,
       "listedPrice": 48175.0,
       "goldAmount": 47599.0,
@@ -164,9 +191,9 @@
       "buybackPrice": 47480.0,
       "cashback": 200.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:11.277072+00:00",
+      "checkedAt": "2026-12-08T22:05:34.065735+00:00",
       "previousPrice": 48175.0,
-      "previousCheckedAt": "2026-12-08T21:55:33.901975+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:11.277072+00:00"
     },
     {
       "name": "جنيه ذهب",
@@ -177,7 +204,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/coins/btc-gold-pound-8-gm",
-      "requestedAt": "2026-12-08T22:01:11.277127+00:00",
+      "requestedAt": "2026-12-08T22:05:34.065775+00:00",
       "eligible": false,
       "listedPrice": 47680.0,
       "sourceTime": null,
@@ -191,9 +218,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 616.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:13.130209+00:00",
+      "checkedAt": "2026-12-08T22:05:36.080443+00:00",
       "previousPrice": 47680.0,
-      "previousCheckedAt": "2026-12-08T21:55:35.667958+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:13.130209+00:00"
     },
     {
       "name": "سبيكة 1 جرام",
@@ -204,7 +231,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Bars/1gr-Gold-Bar/",
-      "requestedAt": "2026-12-08T22:01:11.652793+00:00",
+      "requestedAt": "2026-12-08T22:05:34.182097+00:00",
       "eligible": false,
       "listedPrice": 6950.0,
       "goldAmount": 6798.0,
@@ -220,9 +247,9 @@
       "buybackPrice": 6785.0,
       "cashback": 29.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:12.835535+00:00",
+      "checkedAt": "2026-12-08T22:05:35.352458+00:00",
       "previousPrice": 6950.0,
-      "previousCheckedAt": "2026-12-08T21:55:35.098717+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:12.835535+00:00"
     },
     {
       "name": "سبيكة 1 جرام",
@@ -233,7 +260,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/btc-1-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:12.835590+00:00",
+      "requestedAt": "2026-12-08T22:05:35.097039+00:00",
       "eligible": false,
       "listedPrice": 6811.43,
       "sourceTime": null,
@@ -247,9 +274,36 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 187.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:14.711547+00:00",
+      "checkedAt": "2026-12-08T22:05:37.107648+00:00",
       "previousPrice": 6811.43,
-      "previousCheckedAt": "2026-12-08T21:55:36.461684+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:14.711547+00:00"
+    },
+    {
+      "name": "سبيكة 2.5 جرام",
+      "kind": "bars",
+      "weight": 2.5,
+      "karat": 24,
+      "productId": "bar2_5",
+      "store": "الجلا جولد",
+      "brand": "El Galla",
+      "url": "https://www.elgallagold.com/shop/Gold-Bars/2.5gr-Gold-Bar/",
+      "requestedAt": "2026-12-08T22:05:35.352480+00:00",
+      "eligible": false,
+      "listedPrice": 17250.0,
+      "goldAmount": 16995.0,
+      "makingAndVAT": 255.0,
+      "taxIncluded": true,
+      "manufacturingIncluded": true,
+      "stampIncluded": null,
+      "shippingIncluded": null,
+      "sourceTime": null,
+      "inStock": null,
+      "identityVerified": true,
+      "reason": "المصنعية والضريبة ضمن الإجمالي المعلن؛ شمول الدمغة والتوافر ووقت تسعير المنتج غير مؤكدة.",
+      "buybackPrice": 16960.0,
+      "cashback": 72.0,
+      "status": "observed",
+      "checkedAt": "2026-12-08T22:05:36.027812+00:00"
     },
     {
       "name": "سبيكة 2.5 جرام",
@@ -260,7 +314,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/btc-25-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:14.711691+00:00",
+      "requestedAt": "2026-12-08T22:05:36.027834+00:00",
       "eligible": false,
       "listedPrice": 17028.575,
       "sourceTime": null,
@@ -274,9 +328,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 280.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:16.716879+00:00",
+      "checkedAt": "2026-12-08T22:05:38.038600+00:00",
       "previousPrice": 17028.575,
-      "previousCheckedAt": "2026-12-08T21:55:37.669883+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:16.716879+00:00"
     },
     {
       "name": "سبيكة 5 جرام",
@@ -287,7 +341,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Bars/5gr-Gold-Bar/",
-      "requestedAt": "2026-12-08T22:01:16.717025+00:00",
+      "requestedAt": "2026-12-08T22:05:36.080530+00:00",
       "eligible": false,
       "listedPrice": 34390.0,
       "goldAmount": 33995.0,
@@ -303,9 +357,9 @@
       "buybackPrice": 33915.0,
       "cashback": 145.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:17.862488+00:00",
+      "checkedAt": "2026-12-08T22:05:36.789272+00:00",
       "previousPrice": 34390.0,
-      "previousCheckedAt": "2026-12-08T21:55:37.142652+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:17.862488+00:00"
     },
     {
       "name": "سبيكة 5 جرام",
@@ -316,7 +370,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/btc-5-gram-golds-bar",
-      "requestedAt": "2026-12-08T22:01:17.862542+00:00",
+      "requestedAt": "2026-12-08T22:05:36.789294+00:00",
       "eligible": false,
       "listedPrice": 34057.15,
       "sourceTime": null,
@@ -330,9 +384,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 435.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:19.783035+00:00",
+      "checkedAt": "2026-12-08T22:05:38.320643+00:00",
       "previousPrice": 34057.15,
-      "previousCheckedAt": "2026-12-08T21:55:38.455189+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:19.783035+00:00"
     },
     {
       "name": "سبيكة 10 جرام",
@@ -343,7 +397,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Bars/10gr-Gold-Bar/",
-      "requestedAt": "2026-12-08T22:01:19.783236+00:00",
+      "requestedAt": "2026-12-08T22:05:37.107743+00:00",
       "eligible": false,
       "listedPrice": 68760.0,
       "goldAmount": 67990.0,
@@ -359,9 +413,9 @@
       "buybackPrice": 67830.0,
       "cashback": 290.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:20.454005+00:00",
+      "checkedAt": "2026-12-08T22:05:37.779470+00:00",
       "previousPrice": 68760.0,
-      "previousCheckedAt": "2026-12-08T21:55:37.797579+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:20.454005+00:00"
     },
     {
       "name": "سبيكة 10 جرام",
@@ -372,7 +426,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/btc-10-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:20.454058+00:00",
+      "requestedAt": "2026-12-08T22:05:37.779491+00:00",
       "eligible": false,
       "listedPrice": 68114.3,
       "sourceTime": null,
@@ -386,9 +440,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 840.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:22.427187+00:00",
+      "checkedAt": "2026-12-08T22:05:39.741975+00:00",
       "previousPrice": 68114.3,
-      "previousCheckedAt": "2026-12-08T21:55:39.942197+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:22.427187+00:00"
     },
     {
       "name": "سبيكة 20 جرام",
@@ -399,7 +453,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Bars/20gr-Gold-Bar/",
-      "requestedAt": "2026-12-08T22:01:22.427380+00:00",
+      "requestedAt": "2026-12-08T22:05:38.038693+00:00",
       "eligible": false,
       "listedPrice": 137500.0,
       "goldAmount": 135980.0,
@@ -415,9 +469,9 @@
       "buybackPrice": 135660.0,
       "cashback": 580.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:23.105285+00:00",
+      "checkedAt": "2026-12-08T22:05:38.708214+00:00",
       "previousPrice": 137500.0,
-      "previousCheckedAt": "2026-12-08T21:55:38.979631+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:23.105285+00:00"
     },
     {
       "name": "سبيكة 20 جرام",
@@ -428,7 +482,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/btc-20-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:23.105338+00:00",
+      "requestedAt": "2026-12-08T22:05:38.320771+00:00",
       "eligible": false,
       "listedPrice": 136228.6,
       "sourceTime": null,
@@ -442,9 +496,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 1640.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:24.960673+00:00",
+      "checkedAt": "2026-12-08T22:05:40.324672+00:00",
       "previousPrice": 136228.6,
-      "previousCheckedAt": "2026-12-08T21:55:40.170892+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:24.960673+00:00"
     },
     {
       "name": "سبيكة 50 جرام",
@@ -455,7 +509,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Bars/50gr-Gold-Bar/",
-      "requestedAt": "2026-12-08T22:01:24.960898+00:00",
+      "requestedAt": "2026-12-08T22:05:38.708235+00:00",
       "eligible": false,
       "listedPrice": 343600.0,
       "goldAmount": 339950.0,
@@ -471,9 +525,9 @@
       "buybackPrice": 339150.0,
       "cashback": 1450.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:25.618469+00:00",
+      "checkedAt": "2026-12-08T22:05:39.520803+00:00",
       "previousPrice": 343600.0,
-      "previousCheckedAt": "2026-12-08T21:55:39.892848+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:25.618469+00:00"
     },
     {
       "name": "سبيكة 50 جرام",
@@ -484,7 +538,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/btc-50-gram-golds-bar",
-      "requestedAt": "2026-12-08T22:01:25.618524+00:00",
+      "requestedAt": "2026-12-08T22:05:39.520824+00:00",
       "eligible": false,
       "listedPrice": 340571.5,
       "sourceTime": null,
@@ -498,9 +552,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 3950.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:27.459822+00:00",
+      "checkedAt": "2026-12-08T22:05:41.054895+00:00",
       "previousPrice": 340571.5,
-      "previousCheckedAt": "2026-12-08T21:55:42.153347+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:27.459822+00:00"
     },
     {
       "name": "سبيكة 100 جرام",
@@ -511,7 +565,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Bars/100gr-Gold-Bar/",
-      "requestedAt": "2026-12-08T22:01:27.460016+00:00",
+      "requestedAt": "2026-12-08T22:05:39.742112+00:00",
       "eligible": false,
       "listedPrice": 687100.0,
       "goldAmount": 679900.0,
@@ -527,9 +581,9 @@
       "buybackPrice": 678300.0,
       "cashback": 2900.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:28.128715+00:00",
+      "checkedAt": "2026-12-08T22:05:40.397982+00:00",
       "previousPrice": 687100.0,
-      "previousCheckedAt": "2026-12-08T21:55:40.577350+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:28.128715+00:00"
     },
     {
       "name": "سبيكة 100 جرام",
@@ -540,7 +594,7 @@
       "store": "دهب زمان",
       "brand": "BTC",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/btc-100-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:28.128769+00:00",
+      "requestedAt": "2026-12-08T22:05:40.324815+00:00",
       "eligible": false,
       "listedPrice": 681143.0,
       "sourceTime": null,
@@ -554,9 +608,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 7700.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:30.118622+00:00",
+      "checkedAt": "2026-12-08T22:05:41.848494+00:00",
       "previousPrice": 681143.0,
-      "previousCheckedAt": "2026-12-08T21:55:41.927430+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:30.118622+00:00"
     },
     {
       "name": "أونصة ذهب فعلية",
@@ -568,7 +622,7 @@
       "store": "الجلا جولد",
       "brand": "El Galla",
       "url": "https://www.elgallagold.com/shop/Gold-Bars/One-Troy-Ounce-Gold-Bar/",
-      "requestedAt": "2026-12-08T22:01:28.413975+00:00",
+      "requestedAt": "2026-12-08T22:05:40.398004+00:00",
       "eligible": false,
       "listedPrice": 213780.0,
       "goldAmount": 211448.0,
@@ -584,9 +638,9 @@
       "buybackPrice": 210950.0,
       "cashback": 902.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:29.095724+00:00",
+      "checkedAt": "2026-12-08T22:05:41.874572+00:00",
       "previousPrice": 213780.0,
-      "previousCheckedAt": "2026-12-08T21:55:41.779420+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:29.095724+00:00"
     },
     {
       "name": "سبيكة 1 جرام",
@@ -597,7 +651,7 @@
       "store": "دهب زمان",
       "brand": "Gold Era",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/gold-era-1-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:29.095777+00:00",
+      "requestedAt": "2026-12-08T22:05:41.055028+00:00",
       "eligible": false,
       "listedPrice": 6811.43,
       "sourceTime": null,
@@ -611,9 +665,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 175.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:30.994944+00:00",
+      "checkedAt": "2026-12-08T22:05:42.571756+00:00",
       "previousPrice": 6811.43,
-      "previousCheckedAt": "2026-12-08T21:55:43.828732+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:30.994944+00:00"
     },
     {
       "name": "سبيكة 5 جرام",
@@ -624,7 +678,7 @@
       "store": "دهب زمان",
       "brand": "Gold Era",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/gold-era-5-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:30.995130+00:00",
+      "requestedAt": "2026-12-08T22:05:41.874605+00:00",
       "eligible": false,
       "listedPrice": 34057.15,
       "sourceTime": null,
@@ -638,9 +692,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 385.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:32.820861+00:00",
+      "checkedAt": "2026-12-08T22:05:43.463448+00:00",
       "previousPrice": 34057.15,
-      "previousCheckedAt": "2026-12-08T21:55:43.886919+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:32.820861+00:00"
     },
     {
       "name": "سبيكة 10 جرام",
@@ -651,7 +705,7 @@
       "store": "دهب زمان",
       "brand": "Gold Era",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/gold-era-10-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:31.978256+00:00",
+      "requestedAt": "2026-12-08T22:05:42.571937+00:00",
       "eligible": false,
       "listedPrice": 68114.3,
       "sourceTime": null,
@@ -665,9 +719,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 750.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:33.821934+00:00",
+      "checkedAt": "2026-12-08T22:05:44.574840+00:00",
       "previousPrice": 68114.3,
-      "previousCheckedAt": "2026-12-08T21:55:45.867703+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:33.821934+00:00"
     },
     {
       "name": "سبيكة 20 جرام",
@@ -678,7 +732,7 @@
       "store": "دهب زمان",
       "brand": "Gold Era",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/gold-era-20-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:32.821057+00:00",
+      "requestedAt": "2026-12-08T22:05:43.433750+00:00",
       "eligible": false,
       "listedPrice": 136228.6,
       "sourceTime": null,
@@ -692,9 +746,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 1400.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:34.701141+00:00",
+      "checkedAt": "2026-12-08T22:05:45.438716+00:00",
       "previousPrice": 136228.6,
-      "previousCheckedAt": "2026-12-08T21:55:45.918523+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:34.701141+00:00"
     },
     {
       "name": "سبيكة 50 جرام",
@@ -705,7 +759,7 @@
       "store": "دهب زمان",
       "brand": "Gold Era",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/gold-era-50-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:33.195683+00:00",
+      "requestedAt": "2026-12-08T22:05:43.463579+00:00",
       "eligible": false,
       "listedPrice": 340571.5,
       "sourceTime": null,
@@ -719,9 +773,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 3300.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:34.738833+00:00",
+      "checkedAt": "2026-12-08T22:05:45.515990+00:00",
       "previousPrice": 340571.5,
-      "previousCheckedAt": "2026-12-08T21:55:45.893180+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:34.738833+00:00"
     },
     {
       "name": "سبيكة 100 جرام",
@@ -732,7 +786,7 @@
       "store": "دهب زمان",
       "brand": "Gold Era",
       "url": "https://dahabzaman.eg/en/products/gold/ingots/gold-era-100-gram-gold-bar",
-      "requestedAt": "2026-12-08T22:01:33.822097+00:00",
+      "requestedAt": "2026-12-08T22:05:44.574937+00:00",
       "eligible": false,
       "listedPrice": 681143.0,
       "sourceTime": null,
@@ -746,9 +800,9 @@
       "reason": "سعر منشور للمنتج؛ شمول المصنعية والضريبة والدمغة ووقت التسعير غير مؤكدة، والسعر النهائي يراجَع لدى المتجر.",
       "declaredMakingCharge": 6400.0,
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:35.685095+00:00",
+      "checkedAt": "2026-12-08T22:05:46.533523+00:00",
       "previousPrice": 681143.0,
-      "previousCheckedAt": "2026-12-08T21:55:47.435298+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:35.685095+00:00"
     },
     {
       "name": "ربع جنيه ذهب",
@@ -759,7 +813,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/quarter-gold-pound-2-gm-queen-elizabeth-2/",
-      "requestedAt": "2026-12-08T22:01:34.701334+00:00",
+      "requestedAt": "2026-12-08T22:05:45.438855+00:00",
       "eligible": false,
       "listedPrice": 12070.0,
       "sourceTime": null,
@@ -772,9 +826,9 @@
       "productTitle": "Quarter Gold Pound – 2 gm (Queen Elizabeth)",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:38.573325+00:00",
+      "checkedAt": "2026-12-08T22:05:48.536349+00:00",
       "previousPrice": 12070.0,
-      "previousCheckedAt": "2026-12-08T21:55:58.529299+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:38.573325+00:00"
     },
     {
       "name": "نصف جنيه ذهب",
@@ -785,7 +839,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/half-gold-pound-4-gm-queen-elizabeth-2/",
-      "requestedAt": "2026-12-08T22:01:34.739022+00:00",
+      "requestedAt": "2026-12-08T22:05:45.516121+00:00",
       "eligible": false,
       "listedPrice": 24120.0,
       "sourceTime": null,
@@ -798,9 +852,9 @@
       "productTitle": "Half Gold Pound – 4 gm (Queen Elizabeth)",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:38.797207+00:00",
+      "checkedAt": "2026-12-08T22:05:47.364569+00:00",
       "previousPrice": 24120.0,
-      "previousCheckedAt": "2026-12-08T21:55:56.202850+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:38.797207+00:00"
     },
     {
       "name": "جنيه ذهب",
@@ -811,7 +865,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/gold-pound-8-gm-queen-elizabeth-2/",
-      "requestedAt": "2026-12-08T22:01:35.685311+00:00",
+      "requestedAt": "2026-12-08T22:05:46.533701+00:00",
       "eligible": false,
       "listedPrice": 48216.0,
       "sourceTime": null,
@@ -824,9 +878,9 @@
       "productTitle": "Gold Pound – 8 gm (Queen Elizabeth)",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:40.142281+00:00",
+      "checkedAt": "2026-12-08T22:05:48.138321+00:00",
       "previousPrice": 48216.0,
-      "previousCheckedAt": "2026-12-08T21:55:56.854699+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:40.142281+00:00"
     },
     {
       "name": "سبيكة 1 جرام",
@@ -837,7 +891,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/gold-era-1-gram-gold-bar/",
-      "requestedAt": "2026-12-08T22:01:38.573394+00:00",
+      "requestedAt": "2026-12-08T22:05:47.364589+00:00",
       "eligible": false,
       "listedPrice": 6980.714285714285,
       "sourceTime": null,
@@ -850,9 +904,9 @@
       "productTitle": "Gold 1 Gram Ingot",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:41.021598+00:00",
+      "checkedAt": "2026-12-08T22:05:51.825959+00:00",
       "previousPrice": 6980.714285714285,
-      "previousCheckedAt": "2026-12-08T21:55:58.044313+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:41.021598+00:00"
     },
     {
       "name": "سبيكة 2.5 جرام",
@@ -863,7 +917,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/gold-era-2-5-gold-grams-bar/",
-      "requestedAt": "2026-12-08T22:01:38.797277+00:00",
+      "requestedAt": "2026-12-08T22:05:48.138345+00:00",
       "eligible": false,
       "listedPrice": 17276.785714285714,
       "sourceTime": null,
@@ -876,9 +930,9 @@
       "productTitle": "Gold 2.5 Grams Ingot",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:40.390122+00:00",
+      "checkedAt": "2026-12-08T22:05:50.468381+00:00",
       "previousPrice": 17276.785714285714,
-      "previousCheckedAt": "2026-12-08T21:55:58.770088+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:40.390122+00:00"
     },
     {
       "name": "سبيكة 5 جرام",
@@ -889,7 +943,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/gold-era-5-grams-gold-bar/",
-      "requestedAt": "2026-12-08T22:01:40.142349+00:00",
+      "requestedAt": "2026-12-08T22:05:48.536381+00:00",
       "eligible": false,
       "listedPrice": 34413.57142857143,
       "sourceTime": null,
@@ -902,9 +956,9 @@
       "productTitle": "Gold 5 Gram Ingot",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:42.011357+00:00",
+      "checkedAt": "2026-12-08T22:05:50.394509+00:00",
       "previousPrice": 34413.57142857143,
-      "previousCheckedAt": "2026-12-08T21:56:03.190053+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:42.011357+00:00"
     },
     {
       "name": "سبيكة 10 جرام",
@@ -915,7 +969,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/gold-era-10-grams-gold-ingot/",
-      "requestedAt": "2026-12-08T22:01:40.390345+00:00",
+      "requestedAt": "2026-12-08T22:05:50.394661+00:00",
       "eligible": false,
       "listedPrice": 68807.14285714286,
       "sourceTime": null,
@@ -928,9 +982,9 @@
       "productTitle": "Gold 10 Gram Ingot",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:42.326936+00:00",
+      "checkedAt": "2026-12-08T22:05:52.284378+00:00",
       "previousPrice": 68807.14285714286,
-      "previousCheckedAt": "2026-12-08T21:56:04.347679+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:42.326936+00:00"
     },
     {
       "name": "سبيكة 20 جرام",
@@ -941,7 +995,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/20-grams-gold-bar/",
-      "requestedAt": "2026-12-08T22:01:41.021799+00:00",
+      "requestedAt": "2026-12-08T22:05:50.468403+00:00",
       "eligible": false,
       "listedPrice": 137514.2857142857,
       "sourceTime": null,
@@ -954,9 +1008,9 @@
       "productTitle": "Gold 20 Gram Ingot",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:42.538331+00:00",
+      "checkedAt": "2026-12-08T22:05:52.106923+00:00",
       "previousPrice": 137514.2857142857,
-      "previousCheckedAt": "2026-12-08T21:56:03.997732+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:42.538331+00:00"
     },
     {
       "name": "سبيكة 50 جرام",
@@ -967,7 +1021,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/gold-era-gold-50-grams-bar/",
-      "requestedAt": "2026-12-08T22:01:42.011438+00:00",
+      "requestedAt": "2026-12-08T22:05:51.826086+00:00",
       "eligible": false,
       "listedPrice": 343585.71428571426,
       "sourceTime": null,
@@ -980,9 +1034,9 @@
       "productTitle": "Gold 50 Gram Ingot",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:46.202433+00:00",
+      "checkedAt": "2026-12-08T22:05:55.953552+00:00",
       "previousPrice": 343585.71428571426,
-      "previousCheckedAt": "2026-12-08T21:56:06.115825+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:46.202433+00:00"
     },
     {
       "name": "سبيكة 100 جرام",
@@ -993,7 +1047,7 @@
       "store": "جولد إيرا",
       "brand": "Gold Era",
       "url": "https://gold-era.eg/product/100-grams-gold-bar/",
-      "requestedAt": "2026-12-08T22:01:42.327002+00:00",
+      "requestedAt": "2026-12-08T22:05:52.106946+00:00",
       "eligible": false,
       "listedPrice": 686971.4285714285,
       "sourceTime": null,
@@ -1006,9 +1060,9 @@
       "productTitle": "Gold 100 Gram Ingot",
       "reason": "سعر المنتج مطابق لصفحة الشراء. شمول الضريبة والشحن يراجع قبل الدفع.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:44.239889+00:00",
+      "checkedAt": "2026-12-08T22:05:54.910398+00:00",
       "previousPrice": 686971.4285714285,
-      "previousCheckedAt": "2026-12-08T21:56:06.621297+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:44.239889+00:00"
     },
     {
       "name": "ربع جنيه ذهب",
@@ -1019,7 +1073,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/2gm-322",
-      "requestedAt": "2026-12-08T22:01:42.538401+00:00",
+      "requestedAt": "2026-12-08T22:05:52.284409+00:00",
       "eligible": false,
       "listedPrice": 12310.25,
       "sourceTime": null,
@@ -1032,9 +1086,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:43.509008+00:00",
+      "checkedAt": "2026-12-08T22:05:53.259827+00:00",
       "previousPrice": 12310.25,
-      "previousCheckedAt": "2026-12-08T21:56:05.307852+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:43.509008+00:00"
     },
     {
       "name": "نصف جنيه ذهب",
@@ -1045,7 +1099,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/4gm-329",
-      "requestedAt": "2026-12-08T22:01:43.509058+00:00",
+      "requestedAt": "2026-12-08T22:05:53.259849+00:00",
       "eligible": false,
       "listedPrice": 24600.0,
       "sourceTime": null,
@@ -1058,9 +1112,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:44.481461+00:00",
+      "checkedAt": "2026-12-08T22:05:54.212112+00:00",
       "previousPrice": 24600.0,
-      "previousCheckedAt": "2026-12-08T21:56:07.185921+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:44.481461+00:00"
     },
     {
       "name": "جنيه ذهب",
@@ -1071,7 +1125,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/8gm-340",
-      "requestedAt": "2026-12-08T22:01:44.239945+00:00",
+      "requestedAt": "2026-12-08T22:05:54.212137+00:00",
       "eligible": false,
       "listedPrice": 49159.0,
       "sourceTime": null,
@@ -1084,9 +1138,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:45.182766+00:00",
+      "checkedAt": "2026-12-08T22:05:55.403928+00:00",
       "previousPrice": 49159.0,
-      "previousCheckedAt": "2026-12-08T21:56:07.039358+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:45.182766+00:00"
     },
     {
       "name": "سبيكة 1 جرام",
@@ -1097,7 +1151,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/1gm-311",
-      "requestedAt": "2026-12-08T22:01:44.481518+00:00",
+      "requestedAt": "2026-12-08T22:05:54.910423+00:00",
       "eligible": false,
       "listedPrice": 7123.79,
       "sourceTime": null,
@@ -1110,9 +1164,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:45.414948+00:00",
+      "checkedAt": "2026-12-08T22:05:55.818454+00:00",
       "previousPrice": 7123.79,
-      "previousCheckedAt": "2026-12-08T21:56:07.746196+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:45.414948+00:00"
     },
     {
       "name": "سبيكة 2.5 جرام",
@@ -1123,7 +1177,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/2-5gm-314",
-      "requestedAt": "2026-12-08T22:01:45.182824+00:00",
+      "requestedAt": "2026-12-08T22:05:55.403952+00:00",
       "eligible": false,
       "listedPrice": 17617.28,
       "sourceTime": null,
@@ -1136,9 +1190,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:46.109027+00:00",
+      "checkedAt": "2026-12-08T22:05:56.272798+00:00",
       "previousPrice": 17617.28,
-      "previousCheckedAt": "2026-12-08T21:56:08.033919+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:46.109027+00:00"
     },
     {
       "name": "سبيكة 5 جرام",
@@ -1149,7 +1203,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/5gm-335",
-      "requestedAt": "2026-12-08T22:01:45.415006+00:00",
+      "requestedAt": "2026-12-08T22:05:55.818477+00:00",
       "eligible": false,
       "listedPrice": 35106.44,
       "sourceTime": null,
@@ -1162,9 +1216,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:46.337920+00:00",
+      "checkedAt": "2026-12-08T22:05:56.749738+00:00",
       "previousPrice": 35106.44,
-      "previousCheckedAt": "2026-12-08T21:56:08.118731+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:46.337920+00:00"
     },
     {
       "name": "سبيكة 10 جرام",
@@ -1175,7 +1229,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/10gm-307",
-      "requestedAt": "2026-12-08T22:01:46.109087+00:00",
+      "requestedAt": "2026-12-08T22:05:55.953582+00:00",
       "eligible": false,
       "listedPrice": 70182.14,
       "sourceTime": null,
@@ -1188,9 +1242,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:47.004975+00:00",
+      "checkedAt": "2026-12-08T22:05:56.860622+00:00",
       "previousPrice": 70182.14,
-      "previousCheckedAt": "2026-12-08T21:56:08.832013+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:47.004975+00:00"
     },
     {
       "name": "سبيكة 20 جرام",
@@ -1201,7 +1255,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/20gm-318",
-      "requestedAt": "2026-12-08T22:01:46.202493+00:00",
+      "requestedAt": "2026-12-08T22:05:56.272825+00:00",
       "eligible": false,
       "listedPrice": 140323.27,
       "sourceTime": null,
@@ -1214,9 +1268,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:47.148548+00:00",
+      "checkedAt": "2026-12-08T22:05:57.209258+00:00",
       "previousPrice": 140323.27,
-      "previousCheckedAt": "2026-12-08T21:56:09.096736+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:47.148548+00:00"
     },
     {
       "name": "سبيكة 50 جرام",
@@ -1227,7 +1281,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/50gm-334",
-      "requestedAt": "2026-12-08T22:01:46.337986+00:00",
+      "requestedAt": "2026-12-08T22:05:56.749766+00:00",
       "eligible": false,
       "listedPrice": 350654.43,
       "sourceTime": null,
@@ -1240,9 +1294,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:47.254891+00:00",
+      "checkedAt": "2026-12-08T22:05:57.671255+00:00",
       "previousPrice": 350654.43,
-      "previousCheckedAt": "2026-12-08T21:56:09.089291+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:47.254891+00:00"
     },
     {
       "name": "سبيكة 100 جرام",
@@ -1253,7 +1307,7 @@
       "store": "BTC",
       "brand": "BTC",
       "url": "https://eg-backend.bulliontradingcenter.com/shop/100gm-306",
-      "requestedAt": "2026-12-08T22:01:47.005045+00:00",
+      "requestedAt": "2026-12-08T22:05:56.860649+00:00",
       "eligible": false,
       "listedPrice": 701103.87,
       "sourceTime": null,
@@ -1266,9 +1320,9 @@
       "priceKind": "indicative",
       "reason": "سعر استرشادي للوزن المعروض. التصميم والتوافر والرسوم والإجمالي يراجعون قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:47.956474+00:00",
+      "checkedAt": "2026-12-08T22:05:57.922661+00:00",
       "previousPrice": 701103.87,
-      "previousCheckedAt": "2026-12-08T21:56:09.741868+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:47.956474+00:00"
     },
     {
       "productId": "bar10",
@@ -1281,7 +1335,7 @@
       "seller": "آل حسن",
       "sku": "171",
       "url": "https://market.isagha.com/products/171",
-      "requestedAt": "2026-12-08T22:01:47.148623+00:00",
+      "requestedAt": "2026-12-08T22:05:57.209285+00:00",
       "eligible": false,
       "listedPrice": 69425,
       "sourceTime": null,
@@ -1294,9 +1348,9 @@
       "shippingIncluded": null,
       "reason": "سعر المنتج لدى البائع المحدد عبر آي صاغة؛ وقت تسعير المنتج وشمول الرسوم غير مثبتين، والإجمالي يراجع قبل الشراء.",
       "status": "observed",
-      "checkedAt": "2026-12-08T22:01:47.656477+00:00",
+      "checkedAt": "2026-12-08T22:05:57.800948+00:00",
       "previousPrice": 69425,
-      "previousCheckedAt": "2026-12-08T21:56:09.654457+00:00"
+      "previousCheckedAt": "2026-12-08T22:01:47.656477+00:00"
     }
   ],
   "retailers": [
@@ -1309,8 +1363,8 @@
   ],
   "verification": {
     "checkedProducts": 49,
-    "publishedOffers": 45,
-    "excludedOffers": 4
+    "publishedOffers": 47,
+    "excludedOffers": 2
   },
   "qualifiedStores": 0,
   "coverageNotes": [
