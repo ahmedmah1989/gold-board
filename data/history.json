@@ -1,31 +1,24 @@
 {
   "schemaVersion": 1,
   "collectorVersion": 2,
-  "checkedDate": "2026-12-17",
-  "checkedAt": "2026-12-17T00:01:18.596833+00:00",
+  "checkedDate": "2026-12-18",
+  "checkedAt": "2026-12-18T00:01:17.915692+00:00",
   "source": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{date}/v1/currencies/xau.json",
   "fallbackSource": "https://{date}.currency-api.pages.dev/v1/currencies/xau.json",
   "kind": "daily_reference_not_exchange_close",
   "independentVerification": "partial_manual_sample_only",
   "profile": {
     "expectedWeekdays": 267,
-    "availableWeekdays": 264,
+    "availableWeekdays": 265,
     "missingWeekdays": [
-      "2025-12-10",
       "2026-12-03",
-      "2026-12-17"
+      "2026-12-18"
     ],
-    "lastReferenceDate": "2026-12-16",
+    "lastReferenceDate": "2026-12-17",
     "maxCalendarGap": 3,
     "calendar": "Weekdays only; exchange holidays not independently reconciled"
   },
   "points": [
-    {
-      "d": "2024-12-14",
-      "usd": 2648.82067881,
-      "egp": 134563.25827538,
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-14/v1/currencies/xau.json"
-    },
     {
       "d": "2024-12-15",
       "usd": 2648.91119154,
@@ -43,6 +36,12 @@
       "usd": 2656.89990262,
       "egp": 134982.68235646,
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-17/v1/currencies/xau.json"
+    },
+    {
+      "d": "2024-12-18",
+      "usd": 2643.43894489,
+      "egp": 134531.83800715,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-18/v1/currencies/xau.json"
     },
     {
       "d": "2025-12-11",
@@ -1932,6 +1931,12 @@
       "usd": 3656.78445047,
       "egp": 198236.62674506,
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-16/v1/currencies/xau.json"
+    },
+    {
+      "d": "2026-12-17",
+      "usd": 3680.893073,
+      "egp": 199463.37654101,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-17/v1/currencies/xau.json"
     }
   ]
 }
