@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "automatedCheckedAt": "2026-12-19T00:01:38.861467+00:00",
-  "quoteSnapshotTime": "2026-12-19T00:01:14.981219+00:00",
+  "automatedCheckedAt": "2026-12-19T00:05:59.994947+00:00",
+  "quoteSnapshotTime": "2026-12-19T00:05:35.958327+00:00",
   "arithmetic": {
     "method": "Python Decimal with original input prices; frontend independently checked in Node tests",
     "values": {
@@ -17,13 +17,12 @@
     "note": "Arithmetic only; snapshot timestamps must be assessed separately. Values are retained at quoteSnapshotTime, not live prices."
   },
   "historyProfile": {
-    "expectedWeekdays": 267,
+    "expectedWeekdays": 266,
     "availableWeekdays": 265,
     "missingWeekdays": [
-      "2026-12-03",
-      "2026-12-18"
+      "2026-12-03"
     ],
-    "lastReferenceDate": "2026-12-17",
+    "lastReferenceDate": "2026-12-18",
     "maxCalendarGap": 3,
     "calendar": "Weekdays only; exchange holidays not independently reconciled"
   },
