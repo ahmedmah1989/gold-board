@@ -1,30 +1,23 @@
 {
   "schemaVersion": 1,
   "collectorVersion": 2,
-  "checkedDate": "2026-12-18",
-  "checkedAt": "2026-12-18T00:01:17.915692+00:00",
+  "checkedDate": "2026-12-19",
+  "checkedAt": "2026-12-19T00:01:44.633862+00:00",
   "source": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{date}/v1/currencies/xau.json",
   "fallbackSource": "https://{date}.currency-api.pages.dev/v1/currencies/xau.json",
   "kind": "daily_reference_not_exchange_close",
   "independentVerification": "partial_manual_sample_only",
   "profile": {
-    "expectedWeekdays": 267,
+    "expectedWeekdays": 266,
     "availableWeekdays": 265,
     "missingWeekdays": [
-      "2026-12-03",
-      "2026-12-18"
+      "2026-12-03"
     ],
-    "lastReferenceDate": "2026-12-17",
+    "lastReferenceDate": "2026-12-18",
     "maxCalendarGap": 3,
     "calendar": "Weekdays only; exchange holidays not independently reconciled"
   },
   "points": [
-    {
-      "d": "2024-12-15",
-      "usd": 2648.91119154,
-      "egp": 134608.40305065,
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-15/v1/currencies/xau.json"
-    },
     {
       "d": "2024-12-16",
       "usd": 2652.59025438,
@@ -44,9 +37,10 @@
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-18/v1/currencies/xau.json"
     },
     {
-      "d": "2025-12-11",
-      "usd": 4212.35492123,
-      "egp": 200545.65234255
+      "d": "2024-12-19",
+      "usd": 2617.06456953,
+      "egp": 133128.15709637,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-19/v1/currencies/xau.json"
     },
     {
       "d": "2025-12-12",
@@ -1937,6 +1931,12 @@
       "usd": 3680.893073,
       "egp": 199463.37654101,
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-17/v1/currencies/xau.json"
+    },
+    {
+      "d": "2026-12-18",
+      "usd": 3671.64008693,
+      "egp": 198821.51006571,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-18/v1/currencies/xau.json"
     }
   ]
 }
