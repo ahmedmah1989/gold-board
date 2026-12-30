@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "collectorVersion": 2,
-  "checkedDate": "2026-12-29",
-  "checkedAt": "2026-12-29T02:08:55.814621+00:00",
+  "checkedDate": "2026-12-30",
+  "checkedAt": "2026-12-30T00:34:32.831732+00:00",
   "source": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{date}/v1/currencies/xau.json",
   "fallbackSource": "https://{date}.currency-api.pages.dev/v1/currencies/xau.json",
   "kind": "daily_reference_not_exchange_close",
@@ -12,19 +12,13 @@
     "availableWeekdays": 265,
     "missingWeekdays": [
       "2026-12-03",
-      "2026-12-29"
+      "2026-12-30"
     ],
-    "lastReferenceDate": "2026-12-28",
+    "lastReferenceDate": "2026-12-29",
     "maxCalendarGap": 3,
     "calendar": "Weekdays only; exchange holidays not independently reconciled"
   },
   "points": [
-    {
-      "d": "2024-12-26",
-      "usd": 2627.21638542,
-      "egp": 133715.46617722,
-      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-26/v1/currencies/xau.json"
-    },
     {
       "d": "2024-12-27",
       "usd": 2631.06035153,
@@ -44,9 +38,10 @@
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-29/v1/currencies/xau.json"
     },
     {
-      "d": "2025-12-22",
-      "usd": 4380.03649446,
-      "egp": 208712.53036723
+      "d": "2024-12-30",
+      "usd": 2625.62913356,
+      "egp": 133512.03679767,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2024-12-30/v1/currencies/xau.json"
     },
     {
       "d": "2025-12-23",
@@ -1948,6 +1943,12 @@
       "usd": 3602.79605796,
       "egp": 194394.69694973,
       "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-28/v1/currencies/xau.json"
+    },
+    {
+      "d": "2026-12-29",
+      "usd": 3617.1270968,
+      "egp": 194907.79613727,
+      "url": "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@2026-12-29/v1/currencies/xau.json"
     }
   ]
 }
